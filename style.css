@@ -1,24 +1,21 @@
 
-.header{
-    background-color: rgb(245, 245, 161);
-    color: rgb(1, 106, 1);
-    padding: 20px;
-    border-radius: 15px;
-    margin-top: 50px;
-    font-family: 'Poppins', sans-serif;
-    text-align: center;
-
-    /* This centers your card horizontally */
-  max-width: 450px; /* Stops it from being too wide */
-  margin: 50px auto; /* The "auto" magic centers it horizontally */
-
-  /* This makes it look like a modern 'Traveler' card */
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);/*Add a subtle shadow */
-  text-align: center;
+.header {
+  /* Colors & Typography */
+  background-color: rgb(245, 245, 161);
+  color: rgb(1, 106, 1);
+  font-family: 'Poppins', sans-serif;
   
+  /* Shaping the Card */
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 450px; 
+  margin: 50px auto; 
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+  /* The Flexbox Magic (Section 9) */
   display: flex;
-  flex-direction: column; /* Keeps items stacked vertically for now */
-  align-items: center; /* Ensures everything inside is perfectly centered */
-  gap: 10px; /* Adds a small, clean space between your title and amount */
+  flex-direction: column; 
+  align-items: center; 
+  gap: 10px; 
 }
 
